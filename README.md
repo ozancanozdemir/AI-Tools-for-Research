@@ -8,6 +8,8 @@ The launch of ChatGPT sparked a transformation across many fields, and academia 
 
 [Jenni](https://jenni.ai/)
 
+[Bibby](https://trybibby.com/)
+
 [Trinka](https://www.trinka.ai/)
 
 [Paperpal](https://paperpal.com/)
